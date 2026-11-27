@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café La Plaza — Armenia</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Encabezado principal con logotipo a la izquierda y navegación a la derecha -->
+  <header class="encabezado">
+    <!-- Nombre o logotipo de la cafetería -->
+    <a href="#inicio" class="logo">Café La Plaza</a>
+
+    <!-- Menú de navegación con enlaces principales -->
+    <nav class="navegacion" aria-label="Navegación principal">
+      <ul class="lista-nav">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#menu">Menú</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenedor principal: organiza la barra lateral y el menú en fila -->
+  <main id="inicio" class="contenedor-principal">
+    <!-- Barra lateral fija de 220px con las categorías del menú -->
+    <aside class="barra-lateral" aria-label="Categorías">
+      <h2>Categorías</h2>
+      <ul class="lista-categorias">
+        <li><a href="#bebidas-calientes">Bebidas calientes</a></li>
+        <li><a href="#bebidas-frias">Bebidas frías</a></li>
+        <li><a href="#panaderia">Panadería</a></li>
+        <li><a href="#postres">Postres</a></li>
+      </ul>
+    </aside>
+
+    <!-- Sección principal de productos que ocupa el espacio horizontal disponible -->
+    <section id="menu" class="seccion-productos" aria-label="Nuestro menú">
+      <h2>Nuestro menú</h2>
+
+      <!-- Contenedor flexible que envuelve las tarjetas y respeta el salto de línea -->
+      <div class="rejilla-productos">
+        <!-- Tarjeta 1 -->
+        <article class="tarjeta-producto">
+          <div class="imagen-producto tono-frio" aria-hidden="true">Granizado</div>
+          <div class="contenido-producto">
+            <h3>Granizado de café</h3>
+            <p class="descripcion">Café, hielo y leche condensada, ideal para la tarde.</p>
+            <p class="precio">$ 9.000</p>
+            <button type="button" class="btn-agregar">Agregar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 2 -->
+        <article class="tarjeta-producto">
+          <div class="imagen-producto tono-caliente" aria-hidden="true">Tinto</div>
+          <div class="contenido-producto">
+            <h3>Tinto</h3>
+            <p class="descripcion">Café de origen, preparado en greca.</p>
+            <p class="precio">$ 2.500</p>
+            <button type="button" class="btn-agregar">Agregar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 3 -->
+        <article class="tarjeta-producto">
+          <div class="imagen-producto tono-panaderia" aria-hidden="true">Pandebono</div>
+          <div class="contenido-producto">
+            <h3>Pandebono</h3>
+            <p class="descripcion">Recién horneado, receta tradicional.</p>
+            <p class="precio">$ 3.000</p>
+            <button type="button" class="btn-agregar">Agregar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 4 (aquí pondremos el Producto del día en el siguiente paso) -->
+        <!-- Tarjeta 4: Producto del día (se mantiene en la 4.ª posición del HTML) -->
+        <article class="tarjeta-producto producto-del-dia">
+          <div class="imagen-producto tono-especial" aria-hidden="true">Torta de café</div>
+          <div class="contenido-producto">
+            <h3>Torta de café</h3>
+            <p class="descripcion">Porción esponjosa con aroma a café recién molido del Quindío.</p>
+            <p class="precio">$ 7.500</p>
+            <button type="button" class="btn-agregar">Agregar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 5 -->
+        <article class="tarjeta-producto">
+          <div class="imagen-producto tono-caliente" aria-hidden="true">Capuchino</div>
+          <div class="contenido-producto">
+            <h3>Capuchino</h3>
+            <p class="descripcion">Espresso con leche espumada.</p>
+            <p class="precio">$ 6.500</p>
+            <button type="button" class="btn-agregar">Agregar</button>
+          </div>
+        </article>
+
+        <!-- Tarjeta 6 -->
+        <article class="tarjeta-producto">
+          <div class="imagen-producto tono-postre" aria-hidden="true">Brownie</div>
+          <div class="contenido-producto">
+            <h3>Brownie</h3>
+            <p class="descripcion">Chocolate con nueces.</p>
+            <p class="precio">$ 5.500</p>
+            <button type="button" class="btn-agregar">Agregar</button>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de página con tres columnas de igual ancho -->
+  <footer id="contacto" class="pie-pagina">
+    <!-- Columna 1: Horario de atención -->
+    <div class="columna-footer">
+      <h3>Horario de atención</h3>
+      <p>Lunes a sábado</p>
+      <p>7:00 a. m. a 7:00 p. m.</p>
+    </div>
+
+    <!-- Columna 2: Dirección -->
+    <div class="columna-footer">
+      <h3>Dirección</h3>
+      <p>Calle 21 # 14-35</p>
+      <p>Armenia, Quindío</p>
+    </div>
+
+    <!-- Columna 3: Redes sociales -->
+    <div class="columna-footer">
+      <h3>Redes sociales</h3>
+      <ul class="lista-redes">
+        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#facebook">Facebook</a></li>
+        <li><a href="#whatsapp">WhatsApp</a></li>
+      </ul>
+    </div>
+  </footer>
+
+</body>
+</html>

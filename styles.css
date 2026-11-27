@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: #faf7f2;
+  color: #2c1e16;
+}
+
+.encabezado{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding: 16px 28px;
+    background-color: #f53f07;
+    color: #fff8f0;
+}
+
+.logo{
+
+    font-size: 1.4 rem;
+    font-weight: 700;
+    color:rgb(0, 255, 0);
+    text-decoration: none;
+    white-space: nowrap;
+
+}
+
+.navegacion {
+  display: flex;
+  align-items: center;
+}
+
+.lista-nav {
+  display: flex; 
+  flex-direction: row;
+  align-items: center; 
+  gap: 24px; 
+  list-style: none;
+}
+
+.lista-nav a {
+  color: #fff8f0;
+  text-decoration: none;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.lista-nav a:hover {
+  text-decoration: underline;
+}
+/* Contenedor principal: coloca la barra lateral y la sección de productos lado a lado */
+.contenedor-principal {
+  display: flex; /* Activa Flexbox para el layout principal */
+  flex-direction: row; /* Coloca aside y section en fila */
+  align-items: flex-start; /* Evita que el aside se estire verticalmente si el menú es más alto */
+  gap: 24px; /* Espacio entre barra lateral y productos */
+  padding: 24px 28px;
+}
+
+/* Barra lateral con ancho fijo de 220px */
+.barra-lateral {
+  display: flex;
+  flex-direction: column; /* Apila título y lista de categorías en columna */
+  gap: 12px;
+  width: 220px; /* Requisito: ancho exacto de 220px */
+  flex-shrink: 0; /* Impide que se reduzca por debajo de 220px en pantallas estrechas */
+  padding: 18px;
+  background-color: #1d13a1;
+  border-radius: 10px;
+}
+
+.barra-lateral h2 {
+  font-size: 1.15rem;
+}
+
+/* Lista vertical de categorías */
+.lista-categorias {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.lista-categorias a {
+  color: #3b2314;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.lista-categorias a:hover {
+  text-decoration: underline;
+}
+
+/* Sección de productos: toma todo el espacio horizontal restante */
+.seccion-productos {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  flex: 1; /* Ocupa el espacio libre al lado del aside de 220px */
+  min-width: 0; /* Evita desbordamientos en contenedores flexibles */
+}
+
+.seccion-productos h2 {
+  font-size: 1.35rem;
+}
+
+/* Contenedor de tarjetas con salto de línea automático */
+.rejilla-productos {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap; /* Permite que las tarjetas pasen a la siguiente fila cuando no caben */
+  justify-content: flex-start;
+  align-items: stretch; /* Iguala la altura de las tarjetas en una misma fila */
+  gap: 20px; /* Separación uniforme entre tarjetas */
+}
+
+/* Tarjeta individual de 250px de ancho */
+.tarjeta-producto {
+  display: flex;
+  flex-direction: column; /* Organiza imagen y contenido en columna */
+  width: 250px; /* Requisito: ancho de 250px */
+  background-color: #ffffff;
+  border: 1px solid #e2d5c3;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Bloque visual superior de cada producto */
+.imagen-producto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #2c1e16;
+}
+
+/* Variaciones de color para diferenciar visualmente cada bloque */
+.tono-frio {
+  background-color: #d7ebf2;
+}
+
+.tono-caliente {
+  background-color: #ead3be;
+}
+
+.tono-panaderia {
+  background-color: #f5dfb8;
+}
+
+.tono-especial {
+  background-color: #f7cf88;
+}
+
+.tono-postre {
+  background-color: #e3c4b4;
+}
+
+/* Cuerpo de texto y botón dentro de cada tarjeta */
+.contenido-producto {
+  display: flex;
+  flex-direction: column;
+  flex: 1; /* Estira el contenedor interno para que el botón quede abajo */
+  gap: 10px;
+  padding: 16px;
+}
+
+.contenido-producto h3 {
+  font-size: 1.1rem;
+}
+
+.descripcion {
+  font-size: 0.92rem;
+  color: #554237;
+}
+
+/* margin-top: auto empuja el precio y el botón Agregar hacia la parte inferior */
+.precio {
+  margin-top: auto;
+  padding-top: 6px;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #3b2314;
+}
+
+.btn-agregar {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  background-color: #3b2314;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-agregar:hover {
+  background-color: #583520;
+}
+
+/* Resalta el producto del día y lo mueve al primer lugar visual sin cambiar el HTML */
+.producto-del-dia {
+  order: -1; /* Valor menor que el default (0) para enviarlo al inicio de la fila */
+  background-color: #fff3d6; /* Fondo cálido distintivo */
+  border: 2px solid #c47a1d; /* Borde resaltado para diferenciarlo */
+}
+
+/* Pie de página flexible con tres columnas de igual ancho */
+.pie-pagina {
+  display: flex; /* Activa Flexbox para distribuir las columnas en fila */
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-start; /* Alinea cada columna desde su parte superior */
+  gap: 24px; /* Separación uniforme entre columnas */
+  padding: 24px 28px;
+  margin-top: 24px;
+  background-color: #3b2314;
+  color: #fff8f0;
+}
+
+/* Cada columna ocupa exactamente el mismo ancho sin importar su contenido */
+.columna-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1; /* Reparte el espacio disponible en partes iguales */
+  min-width: 0; /* Permite que el texto se ajuste sin empujar el ancho de la columna */
+  overflow-wrap: break-word; /* Evita desbordamientos si se escribe un texto largo */
+}
+
+.columna-footer h3 {
+  font-size: 1.05rem;
+}
+
+/* Lista vertical de redes sociales */
+.lista-redes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  list-style: none;
+}
+
+.lista-redes a {
+  color: #fff8f0;
+  text-decoration: none;
+}
+
+.lista-redes a:hover {
+  text-decoration: underline;
+}
